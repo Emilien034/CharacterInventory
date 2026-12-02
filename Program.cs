@@ -25,7 +25,7 @@ class Program
         float totalItemsValue = 0f;
         int mostExpensiveItem = 1;
 
-        Console.WriteLine("---- INVENTORY ----");
+        Console.WriteLine("------ INVENTORY ------");
         for (int i = 0; i < itemNames.Length; i++)
         {
             Console.WriteLine($"{itemNames[i]} : {itemQuantities[i]} / {itemValues[i]}$/u");
@@ -38,9 +38,12 @@ class Program
             }
             
         }
+        Console.WriteLine("-----------------------");
 
+        Console.WriteLine("\n------ STATS ------");
         Console.WriteLine("Total items in inventory : " + totalItems);
         Console.WriteLine("Total items value in inventory : " + totalItemsValue);
         Console.WriteLine("Most expensive item in inventory : " + itemNames[mostExpensiveItem]);
+        Console.WriteLine("-------------------");
     }
 }
