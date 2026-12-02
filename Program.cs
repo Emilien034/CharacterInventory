@@ -23,7 +23,7 @@ class Program
 
         int totalItems = 0;
         float totalItemsValue = 0f;
-        int mostExpensiveItem = 1;
+        int mostExpensiveItem = 0;
 
         Console.WriteLine("------ INVENTORY ------");
         for (int i = 0; i < itemNames.Length; i++)
