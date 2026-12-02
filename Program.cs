@@ -17,6 +17,30 @@ class Program
 {
     static void Main(string[] args)
     {
-        
+        string[] itemNames = ["Feedback Resonator", "Titanium", "Copper", "Glass"];
+        int[] itemQuantities = [1, 5, 4, 2];
+        float[] itemValues = [1000f, 10f, 12f, 60f];
+
+        int totalItems = 0;
+        float totalItemsValue = 0f;
+        int mostExpensiveItem = 1;
+
+        Console.WriteLine("---- INVENTORY ----");
+        for (int i = 0; i < itemNames.Length; i++)
+        {
+            Console.WriteLine($"{itemNames[i]} : {itemQuantities[i]} / {itemValues[i]}$/u");
+            totalItems += itemQuantities[i];
+            totalItemsValue += itemValues[i] * itemQuantities[i];
+
+            if (itemValues[mostExpensiveItem] < itemValues[i])
+            {
+                mostExpensiveItem = i;
+            }
+            
+        }
+
+        Console.WriteLine("Total items in inventory : " + totalItems);
+        Console.WriteLine("Total items value in inventory : " + totalItemsValue);
+        Console.WriteLine("Most expensive item in inventory : " + itemNames[mostExpensiveItem]);
     }
 }
